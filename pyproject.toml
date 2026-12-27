@@ -49,7 +49,7 @@ dependencies = [
     # pydantic pins the exact matching build itself, and a second pin here could
     # only ever contradict it.
     "pydantic-core>=2.50.5,<3",
-    "python-dotenv>=1.2.4",
+    "python-dotenv>=1.2.5",
     "uvicorn>=0.58.0",
     "starlette>=1.11.2,<2",
 ]
